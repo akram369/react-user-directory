@@ -49,7 +49,7 @@ function App() {
   return (
     <div className={dark ? "app dark" : "app"}>
 
-      <h1 className="title">User Directory</h1>
+      <h1 className="title">Tericsoft User Directory</h1>
 
       <div className="controls">
 
