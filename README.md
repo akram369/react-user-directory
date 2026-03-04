@@ -1,16 +1,128 @@
-# React + Vite
+# 🚀 User Directory React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **React + Vite application** that fetches users from a public API and displays them in a responsive interactive UI.
 
-Currently, two official plugins are available:
+This project demonstrates **real-world frontend development concepts** such as API integration, UI state management, animations, and performance optimization.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+(Deploy on Vercel and add link here)
 
-## Expanding the ESLint configuration
+```
+https://your-project.vercel.app
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+
+* 📡 Public API integration
+* 🔍 Search users
+* ⭐ Favorite users
+* 📊 Sort users alphabetically
+* 🌙 Dark / Light mode
+* 👤 User profile modal
+* 💀 Skeleton loading UI
+* ✨ Framer Motion animations
+* 🖼 Dynamic user avatars
+* 📄 Pagination
+* ⚡ React Query API caching
+* 📱 Fully responsive UI
+
+---
+
+## 🛠 Tech Stack
+
+* **React**
+* **Vite**
+* **Framer Motion**
+* **React Query**
+* **CSS3**
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/akram369/react-user-directory.git
+cd react-user-directory
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open in browser:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 📁 Project Structure
+
+```
+src
+│
+├── components
+│   ├── UserCard.jsx
+│   ├── ProfileModal.jsx
+│   └── SkeletonCard.jsx
+│
+├── services
+│   └── api.js
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+---
+
+## 📡 API Used
+
+```
+https://jsonplaceholder.typicode.com/users
+```
+
+A free mock REST API used for testing frontend applications.
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots of your UI here)
+
+---
+
+## 🚀 Future Improvements
+
+* User analytics dashboard
+* Sidebar admin layout
+* Advanced filtering
+* Authentication system
+* Backend integration
+
+---
+
+## 👨‍💻 Author
+
+**Shaik Akram**
+
+Portfolio
+https://deepred-folio.lovable.app/
+
+GitHub
